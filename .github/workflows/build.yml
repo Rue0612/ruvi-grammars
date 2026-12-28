@@ -21,7 +21,7 @@ permissions:
 
 env:
   RUVI_REPOSITORY: Rue0612/ruvi
-  RUVI_COMMIT: e1db90f9e892171a6cefe8d373896af0c29f4ea1
+  RUVI_COMMIT: bd3698fcd3c916abe15161a3fa4f6d56b72b463c
   # A pull request builds the same files without a real address.
   RELEASE: ${{ github.event_name == 'push' && github.ref_name || 'v0' }}
 
