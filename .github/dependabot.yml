@@ -1,5 +1,5 @@
 # Weekly updates of the pinned actions. The container and Ruvi's commit in
-# build.yml change by hand, because they change the published files.
+# ci.yml change by hand, because they change the published files.
 version: 2
 updates:
   - package-ecosystem: github-actions

@@ -9,7 +9,7 @@
 # opens to check them. That job can only read public code, and nothing is cached
 # between runs. Only `publish` can write, and it runs none of that code.
 
-name: Build
+name: CI
 
 on:
   push:
